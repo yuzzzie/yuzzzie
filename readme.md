@@ -1,22 +1,21 @@
 # *Hey there! 👋 I'm Yuzi*
 
-Welcome to my GitHub profile! I'm a passionate learner diving deep into Python, JavaScript, HTML, and CSS. I enjoy building things that solve real-world problems while growing my coding skills.
+I enjoy building things that solve real-world problems whilst improving my programming skills.
 
 ---
 
 ## 🛠 *Tech Stack I'm Learning*
 
-![Skills](https://skillicons.dev/icons?i=py,go,js,cs,nodejs,selenium,bots,raspberrypi,vscode,ubuntu,windows)
+![Skills](https://skillicons.dev/icons?i=py,js,go,cs,selenium,bots,raspberrypi,vscode,ubuntu,windows)
 
 ---
 
-## 🏷️ *What I'm Working On*
+## 🏷️ *What I mostly do*
 
-- Building things that make life easier and more fun.
-- Learning Python, Go, JavaScript, Node.js, and C#.
+- Building things that make my life easier and more fun.
+- Learning Python and Javascript.
 - Exploring AI, automation, and open-source projects.
-- Building smart Raspberry Pi projects and self-hosting services.
-- Listening to music while coding.
+- Listening to music.
 <!-- Needs to be fixed
 ---
 
@@ -32,7 +31,7 @@ Welcome to my GitHub profile! I'm a passionate learner diving deep into Python, 
 
 ---
 
-## 🧑‍💻 *Let's Connect!*
+## 🧑‍💻 *My Socials*
 
 - [![Twitter](https://img.shields.io/twitter/follow/yuzzzie?style=social)](https://x.com/yuzzzie)
 - Feel free to explore my repositories and get in touch if you'd like to collaborate!
